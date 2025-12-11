@@ -1,0 +1,50 @@
+[
+  {
+    "file": "charizard-front-01.jpg",
+    "expected_id": "base1-4",
+    "expected_name": "Charizard",
+    "expected_set": "Base Set",
+    "expected_number": "4/102",
+    "note": "Flat, well-lit shot"
+  },
+  {
+    "file": "charizard-front-01-angle.jpg",
+    "expected_id": "base1-4",
+    "expected_name": "Charizard",
+    "expected_set": "Base Set",
+    "expected_number": "4/102",
+    "note": "45-degree angle to test glare handling"
+  },
+  {
+    "file": "charizard-front-01-lowlight.jpg",
+    "expected_id": "base1-4",
+    "expected_name": "Charizard",
+    "expected_set": "Base Set",
+    "expected_number": "4/102",
+    "note": "Low light to test denoise/brightness"
+  },
+  {
+    "file": "flareon-front-user-01.jpg",
+    "expected_id": null,
+    "expected_name": "Flareon",
+    "expected_set": null,
+    "expected_number": null,
+    "note": "User-supplied flat shot in sleeve; fill set/number after matching to dataset"
+  },
+  {
+    "file": "stufful-holo-user-01.jpg",
+    "expected_id": "megaevo-si-047",
+    "expected_name": "Stufful",
+    "expected_set": "Mega Evolutions",
+    "expected_number": "SI 047/181",
+    "note": "Special Illustration (full art) from Mega Evolutions; holo on stand with background for glare/clutter testing"
+  },
+  {
+    "file": "slakoth-holo-user-01.jpg",
+    "expected_id": "sv-ss-si-083",
+    "expected_name": "Slakoth",
+    "expected_set": "Surging Sparks (Scarlet & Violet)",
+    "expected_number": "SI 083/182",
+    "note": "Special Illustration (full art) from Surging Sparks; diagonal holo glare for deskew/denoise checks"
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "file": "flareon-front-user-01.jpg",
+    "detected_name": "Flareon",
+    "detected_id": null,
+    "detected_set": "Jungle",
+    "detected_number": "3/64",
+    "confidence": 0.82,
+    "image": "https://cdn.example.com/photos/flareon-front-user-01.jpg"
+  },
+  {
+    "file": "stufful-holo-user-01.jpg",
+    "detected_name": "Stufful",
+    "detected_id": "megaevo-si-047",
+    "detected_set": "Mega Evolutions",
+    "detected_number": "SI 047/181",
+    "confidence": 0.9,
+    "image": "https://cdn.example.com/photos/stufful-holo-user-01.jpg"
+  },
+  {
+    "file": "slakoth-holo-user-01.jpg",
+    "detected_name": "Slakoth",
+    "detected_id": "sv-ss-si-083",
+    "detected_set": "Surging Sparks (Scarlet & Violet)",
+    "detected_number": "SI 083/182",
+    "confidence": 0.85,
+    "image": "https://cdn.example.com/photos/slakoth-holo-user-01.jpg"
+  }
+]

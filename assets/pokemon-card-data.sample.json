@@ -1,0 +1,47 @@
+[
+  {
+    "id": "base1-4",
+    "name": "Charizard",
+    "set": "Base Set",
+    "number": "4/102",
+    "rarity": "Holo Rare",
+    "price": 299.99,
+    "image": "https://cdn.example.com/cards/base1-4.png"
+  },
+  {
+    "id": "sv2-220",
+    "name": "Iono",
+    "set": "Paldea Evolved",
+    "number": "220/193",
+    "rarity": "Ultra Rare",
+    "price": 14.25,
+    "image": "https://cdn.example.com/cards/sv2-220.png"
+  },
+  {
+    "id": "megaevo-si-047",
+    "name": "Stufful",
+    "set": "Mega Evolutions",
+    "number": "SI 047/181",
+    "rarity": "Special Illustration Rare (Full Art)",
+    "price": 6.75,
+    "image": "https://cdn.example.com/cards/megaevo-si-047.png"
+  },
+  {
+    "id": "sv-ss-si-083",
+    "name": "Slakoth",
+    "set": "Surging Sparks (Scarlet & Violet)",
+    "number": "SI 083/182",
+    "rarity": "Special Illustration Rare (Full Art)",
+    "price": 5.20,
+    "image": "https://cdn.example.com/cards/sv-ss-si-083.png"
+  },
+  {
+    "id": "jungle-3",
+    "name": "Flareon",
+    "set": "Jungle",
+    "number": "3/64",
+    "rarity": "Holo Rare",
+    "price": 12.00,
+    "image": "https://cdn.example.com/cards/jungle-3.png"
+  }
+]
